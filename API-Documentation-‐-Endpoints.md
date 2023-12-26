@@ -1,12 +1,3 @@
-
-# First Project
-
-## Database Schema Design
-
-![db-schema]
-
-[db-schema]: ./images/airbnb_dbdiagram.png
-
 ## API Documentation
 
 ## USER AUTHENTICATION/AUTHORIZATION
