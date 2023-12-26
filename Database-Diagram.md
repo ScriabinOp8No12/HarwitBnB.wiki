@@ -1,0 +1,1 @@
+![HarwitBnB-DB](https://github.com/ScriabinOp8No12/HarwitBnB/raw/main/images/airbnb_dbdiagram.png)
